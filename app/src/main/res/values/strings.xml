@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MAC 编辑器</string>
+    <string name="xposed_description">给每个 Wi-Fi 一个固定的随机 MAC。</string>
+
+    <string name="status_activated">模块已启用</string>
+    <string name="status_not_activated">模块未启用</string>
+    <string name="status_inactive">模块未生效</string>
+    <string name="status_detail_not_activated">启用模块并重启后，才能读取模块配置。</string>
+    <string name="status_detail_inactive">请确认作用域包含系统框架，然后应用一次设置以激活模块。</string>
+    <string name="status_detail_hook_on">随机 MAC 已开启</string>
+    <string name="status_detail_hook_off">随机 MAC 已关闭，用系统的</string>
+
+    <string name="hook_toggle_label">覆盖随机化 MAC</string>
+    <string name="hook_toggle_desc">需在「设置 — 网络详情 — 隐私」中选择「使用随机 MAC」</string>
+    <string name="force_mac_randomization_label">强制启用 MAC 随机化</string>
+    <string name="force_mac_randomization_desc">强制支持随机化，并始终在网络详情中显示「隐私」选项</string>
+    <string name="iface_sta">Wi-Fi</string>
+    <string name="iface_ap">热点</string>
+    <string name="iface_p2p">Wi-Fi 直连</string>
+
+    <string name="seed_card_title">随机 MAC</string>
+    <string name="seed_toggle_label">为每个 Wi-Fi 生成随机 MAC</string>
+    <string name="seed_desc">同一个网络每次都用同一个 MAC，换新的只影响之后连上的。</string>
+    <string name="seed_label">种子</string>
+    <string name="btn_generate_seed">随机新 MAC</string>
+    <string name="btn_apply_seed">保存并生效</string>
+    <string name="seed_applied">已保存</string>
+    <string name="seed_applied_no_ssid">已保存</string>
+    <string name="seed_empty">还没填 MAC。</string>
+    <string name="seed_invalid">格式不对，得像 8C:79:65:09:46:32。</string>
+
+    <string name="current_ssid">当前 SSID</string>
+    <string name="current_mac">当前生效 MAC</string>
+    <string name="mac_not_set">未知</string>
+    <string name="mac_random">%1$s（随机）</string>
+    <string name="mac_device">%1$s（设备）</string>
+    <string name="open_wifi_settings">打开</string>
+    <string name="footer_note">需要驱动支持 MAC 随机化。启用「%s」后需要重启。</string>
+</resources>
